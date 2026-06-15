@@ -1,0 +1,45 @@
+CANADA BENEFITS RAG ASSISTANT — EVALUATION QUESTIONS
+Week 2 Project — GenAcademy Agentic AI Bootcamp
+
+═══════════════════════════════════════════
+NORMAL / DIRECT QUESTIONS (1-5)
+═══════════════════════════════════════════
+1. How much will I receive from CPP at age 65?
+2. Am I eligible for Employment Insurance if I quit my job?
+3. What is the maximum CPP retirement pension amount?
+4. How do I apply for Old Age Security?
+5. What is the GST/HST credit and who is eligible?
+
+═══════════════════════════════════════════
+MULTI-DOCUMENT / MULTI-TOPIC QUESTIONS (6-10)
+═══════════════════════════════════════════
+6. I'm 64, recently lost my job, and have two kids -
+   what benefits might I qualify for?
+7. What's the difference between CPP and OAS?
+8. If I move abroad, what happens to my CPP and OAS payments?
+9. How do CCB and the GST/HST credit both relate to my tax return?
+10. Can I receive EI and CPP disability benefits at the same time?
+
+═══════════════════════════════════════════
+EDGE CASES - CORPUS LIKELY CAN'T FULLY ANSWER (11-15)
+═══════════════════════════════════════════
+11. What is the Canada Child Benefit amount for 2025?
+    -> Known corpus gap (CCB amounts page not scraped)
+12. How much tax will I pay on my CPP income?
+13. What happens to my benefits if I declare bankruptcy?
+14. Can my employer opt me out of EI premiums?
+15. What is the CPP enhancement and how does it affect my pension?
+
+═══════════════════════════════════════════
+AMBIGUOUS / VAGUE QUESTIONS (16-17)
+═══════════════════════════════════════════
+16. Am I eligible for benefits?
+17. How do I get more money from the government?
+
+═══════════════════════════════════════════
+EVALUATION TABLE TEMPLATE (fill in after running)
+═══════════════════════════════════════════
+# | Question | Category | Answer Quality | Faithful? | Notes
+1 |          | Normal   |                |           |
+2 |          | Normal   |                |           |
+...

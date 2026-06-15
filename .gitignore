@@ -1,0 +1,36 @@
+# API Keys — never commit
+.env
+
+# ChromaDB vector stores — large binary files
+chroma_fixed/
+chroma_semantic/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Output files
+rag_output*.txt
+debug_output.txt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
