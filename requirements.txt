@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-openai
+langchain-experimental
+langchain-text-splitters
+langchain-chroma
+chromadb
+sentence-transformers
+openai
+streamlit
+python-dotenv
+requests
+beautifulsoup4

@@ -1,10 +1,6 @@
 # API Keys — never commit
 .env
 
-# ChromaDB vector stores — large binary files
-chroma_fixed/
-chroma_semantic/
-
 # Python
 __pycache__/
 *.pyc
