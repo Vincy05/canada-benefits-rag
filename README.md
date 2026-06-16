@@ -6,7 +6,7 @@ answer questions about government benefits in plain English — grounded in
 
 **Built for Week 2 of the GenAcademy Mastering Agentic AI Bootcamp.**
 
-🔗 **Live App:** https://your-app-name.streamlit.app
+🔗 **Live App:** https://canada-benefits-rag-kwe7hnnlswbvh5lhoxh5et.streamlit.app/
 
 ---
 
