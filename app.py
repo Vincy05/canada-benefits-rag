@@ -8,6 +8,13 @@ from openai import OpenAI
 
 load_dotenv()
 
+def get_secret(key):
+    """Get API key from .env (local) or st.secrets (Streamlit Cloud)."""
+    value = os.getenv(key)
+    if not value and key in st.secrets:
+        value = st.secrets[key]
+    return value
+
 # ── PAGE CONFIG ──
 st.set_page_config(
     page_title="Canada Benefits Assistant",
@@ -22,7 +29,7 @@ def get_embeddings():
     return OpenAIEmbeddings(
         model="Qwen/Qwen3-Embedding-8B",
         openai_api_base="https://api.studio.nebius.ai/v1",
-        openai_api_key=os.getenv("NEBIUS_API_KEY"),
+        openai_api_key=get_secret("NEBIUS_API_KEY"),
         check_embedding_ctx_length=False
     )
 
@@ -99,7 +106,7 @@ INSTRUCTIONS:
 - Keep the answer concise and in plain language.
 """
 
-    client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+    client = OpenAI(api_key=get_secret("OPENAI_API_KEY"))
 
     response = client.chat.completions.create(
         model="gpt-4o-mini",
